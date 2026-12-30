@@ -1,0 +1,1 @@
+Open index.html in a browser. Keep style.css, script.js and portrait.webp in the same folder. Edit index.html to update details. Contact details and resume are not included yet; add verified details when ready. Project descriptions are drafts based on learning interests.
